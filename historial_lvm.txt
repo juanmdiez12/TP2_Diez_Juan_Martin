@@ -1,0 +1,71 @@
+    1  sudo fdisk /dev/sdd
+    2  free
+    3  swapon -s
+    4  free
+    5  sudo swapon /dev/sdd1
+    6  free
+    7  sudo swapon /dev/sdd1
+    8  sudo swapon /dev/sdd 1
+    9  sudo swapon /dev/sdd1
+   10  sudo swapon /dev/sdd
+   11  sudo mkswap /dev/sdd1
+   12  sudo fdisk -l
+   13  sudo mkswap /dev/sdd1
+   14  sudo fdisk -l
+   15  sudo fdisk /dev/sdd1
+   16  sudo fdisk /dev/sdd
+   17  sudo mkswap /dev/sdd1
+   18  exit
+   19  sudo fdisk -l
+   20  sudo fdisk/dev/sdd
+   21  sudo fdisk /dev/sdd/
+   22  n
+   23  sudo fdisk /dev/sdd
+   24  1nnnm}
+   25  sudo swapon /dev/sdd1
+   26  free
+   27  sudo swapon /dev/sdd1
+   28  sudo mkswap /dev/sdd1
+   29  sudo swapon /dev/sdd1
+   30  free -h
+   31  sudo fdisk /dev/sdc
+   32  free
+   33  sudo fdisk -l
+   34  sudo wipefs -a /dev/sdd2
+   35  sudo wipefs -a /dev/sdd3
+   36  sudo wipefs -a /dev/sdd5
+   37  sudo wipefs -a /dev/sdd6
+   38  sudo wipefs -a /dev/sdb1
+   39  sudo wipefs -a /dev/sdc1
+   40  sudo wipefs -a /dev/sdc2
+   41  sudo pvs
+   42  sudo pvs [cite: 275, 276]
+   43  sudo pvs
+   44  sudo pvcreate /dev/sdd2
+   45  sudo pvcreate /dev/sdd3
+   46  sudo pvcreate /dev/sdd5
+   47  sudo pvcreate /dev/sdd6
+   48  sudo pvcreate /dev/sdc1
+   49  sudo pvcreate /dev/sdc2
+   50  sudo pvs
+   51  sudo vgcreate vg_datos /dev/sdc1 /dev/sdd2
+   52  sudo vgs
+   53  sudo pvs
+   54  sudo vgcreate vg_web /dev/sdc2
+   55  sudo pvs
+   56  sudo lvcreate -L 1G vg_web -n lv_web1
+   57  sudo lvcreate -L 512M vg_web -n lv_web2
+   58  sudo lvcreate -L 512M vg_web -n lv_web3
+   59  sudo lvs
+   60  sudo pvs
+   61  sudo fdisk -l
+   62  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web1
+   63  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web2
+   64  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web3
+   65  git clone https://github.com/juanmdiez12/TP2_Diez_Juan_Martin.git
+   66  cd TP2_Diez_Juan_Martin/
+   67  pwd
+   68  sudo pvs > pvs.txt
+   69  sudo vgs > vgs.txt
+   70  sudo lvs > lvs.txt
+   71  history > historial_lvm.txt
